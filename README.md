@@ -63,3 +63,153 @@ As the IT Administrator, responsibilities include:
 ---
 
 ## Architecture
+Windows Server 2022 (Domain Controller)
+│
+├── Active Directory
+├── Organizational Units
+├── Group Policy
+├── Security Groups
+└── Shared Folder
+
+↓
+
+Windows 11 Client
+
+↓
+
+Domain Authentication
+
+↓
+
+File Access
+
+---
+
+## Project Walkthrough
+
+### 1. Install Windows Server
+
+Screenshot
+
+Description
+
+---
+
+### 2. Configure Active Directory
+
+Screenshot
+
+Description
+
+---
+
+### 3. Create Organizational Units
+
+Screenshot
+
+Description
+
+---
+
+### 4. Create Users
+
+Screenshot
+
+Description
+
+---
+
+### 5. Create Security Groups
+
+Screenshot
+
+Description
+
+---
+
+### 6. Configure Group Policy
+
+Screenshot
+
+Description
+
+---
+
+### 7. Configure Password Policy
+
+Screenshot
+
+Description
+
+---
+
+### 8. Configure Shared Folder Permissions
+
+Screenshot
+
+Description
+
+---
+
+### 9. Join Windows 11 Client
+
+Screenshot
+
+Description
+
+---
+
+### 10. Test Authentication
+
+Screenshot
+
+Description
+
+---
+
+### 11. Help Desk Ticket Simulation
+
+Screenshot
+
+Description
+
+---
+
+## Skills Demonstrated
+
+- Active Directory Administration
+- Identity & Access Management
+- Windows Server Administration
+- Organizational Units
+- Group Policy
+- RBAC
+- Password Management
+- User Provisioning
+- Authentication
+- Windows Administration
+- Help Desk Troubleshooting
+- Documentation
+
+---
+
+## Business Impact
+
+This project demonstrates how centralized identity management improves security, simplifies user administration, enforces consistent password policies, and supports efficient access management within enterprise environments.
+
+The implementation mirrors many of the day-to-day responsibilities performed by Help Desk Analysts, System Administrators, and Identity & Access Management professionals.
+
+---
+
+## Lessons Learned
+
+This project strengthened my understanding of enterprise identity management, Group Policy administration, authentication workflows, and Windows Server management. It also reinforced the importance of documenting administrative procedures and following structured troubleshooting processes.
+
+---
+
+## Future Improvements
+
+- Microsoft Entra ID Integration
+- Hybrid Identity
+- PowerShell Automation
+- Conditional Access
+- Azure AD Connect
